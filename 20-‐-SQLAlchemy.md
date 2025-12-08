@@ -191,8 +191,6 @@ Sukurti programą, kuri:
 
 Sukurti web puslapį kuris laiko aprašymus apie žaidimus ir jų įvertinimus. Turėtų susidėti iš pavadinimų, įvertinimų, aprašymų ir datos kada žaidimas pridėtas į duombazę
 
-https://github.com/MantsSk/CA_Python/wiki/1.-Flask-1-dalis
-
 * Naudoti Flask ir Flask-SQLAlchemy, susipažinimui galite peržiurėti  - https://github.com/MantsSk/CA_Python/wiki/1.-Flask-1-dalis* 
 * Leistų įvesti žaidimus į duomenų bazę (tas pats kas praeitoje užduotyje)
 * Parodytų visų į duomenų bazę įvestų žaidimų sąrašą
