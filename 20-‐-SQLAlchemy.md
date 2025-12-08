@@ -193,7 +193,7 @@ Sukurti web puslapį kuris laiko aprašymus apie žaidimus ir jų įvertinimus. 
 
 https://github.com/MantsSk/CA_Python/wiki/1.-Flask-1-dalis
 
-* Naudoti Flask ir Flask-SQLAlchemy, prisiminimui galite peržiurėti https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EfgzpTuPekJMngjjVNdjok0BIK6_PrJuns5XX5J1F5WwLw?e=LZedc7
+* Naudoti Flask ir Flask-SQLAlchemy, susipažinimui galite peržiurėti  - https://github.com/MantsSk/CA_Python/wiki/1.-Flask-1-dalis* 
 * Leistų įvesti žaidimus į duomenų bazę (tas pats kas praeitoje užduotyje)
 * Parodytų visų į duomenų bazę įvestų žaidimų sąrašą
 * Leistų ištrinti pasirinktą žaidimą iš duomenų bazės
