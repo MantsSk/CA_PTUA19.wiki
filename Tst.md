@@ -84,20 +84,6 @@ Atlikti ir pridėti migracijas.
 
 Šią dalį turite įgyvendinti savarankiškai. Galite naudotis Django dokumentacija.
 
-### UŽDUOTIS A – Slaptažodžio keitimas
-
-Profilio puslapyje turi būti galimybė pakeisti slaptažodį.
-
-Reikalavimai:
-1. Naudoti Django built-in slaptažodžio keitimo formą.
-2. Po sėkmingo slaptažodžio pakeitimo:
-   * Vartotojas neturi būti išlogintas
-   * Turi būti parodytas sėkmės pranešimas
-3. Jei forma neteisinga – turi būti rodomos klaidos.
-4. Funkcionalumas turi veikti tik prisijungusiam vartotojui.
-
-### UŽDUOTIS B – Profilio "Bio" laukas
-
 Išplėskite Profile modelį.
 
 Reikalavimai:
