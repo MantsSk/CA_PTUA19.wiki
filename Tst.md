@@ -19,15 +19,15 @@
 
 | Užduotis | Balai |
 |---|---|
-| 1 dalis – Profilio sistema | 1 taškas |
-| 2 dalis – Papildomos funkcijos (abi) | 1 taškas |
-| Iš viso | 2 taškai |
+| 1 dalis – Profilio sistema | 0.15 taškai |
+| 2 dalis – Papildomos funkcijos (abi) | 0.1 taškas |
+| Iš viso | 0.25 taškai |
 
 Jei 2 dalies užduotys įgyvendintos tik iš dalies – taškas gali būti mažinamas.
 
 ---
 
-## 1 DALIS (1 taškas)
+## 1 DALIS (0.15 taškai)
 ### Vartotojo profilio sistema
 
 Sukurkite pilnai veikiančią vartotojo profilio sistemą. Galite remtis paskaitos medžiaga: 
@@ -80,7 +80,7 @@ Atlikti ir pridėti migracijas.
 
 ---
 
-## 2 DALIS (1 taškas)
+## 2 DALIS (0.1 taškas)
 
 Šią dalį turite įgyvendinti savarankiškai. Galite naudotis Django dokumentacija.
 
