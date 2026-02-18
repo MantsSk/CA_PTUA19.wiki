@@ -5,7 +5,7 @@
 
 Šio kontrolinio metu turite:
 1. Savarankiškai sukurti vartotojo profilio sistemą remiantis pateikta tema -> https://github.com/robotautas/kursas/wiki/Django:-Vartotojo-profilio-puslapis
-2. Išplėsti ją papildomomis funkcijomis.
+2. Išplėsti ją papildomoma funkcija
 
 Ši užduotis tikrina jūsų gebėjimą:
 * Kurti modelius ir ryšius
@@ -92,6 +92,9 @@ Reikalavimai:
    * Atvaizduojamas profilio puslapyje
 4. Jei viršijamas simbolių limitas – turi būti rodomas validacijos klaidos pranešimas.
 5. Atlikti migracijas.
+
+
+
 
 
 ## Atsiskaitymas
