@@ -4,26 +4,22 @@
 ## Tikslas
 
 Šio kontrolinio metu turite:
-1. Savarankiškai sukurti vartotojo profilio sistemą remiantis pateikta tema -> 
+1. Savarankiškai sukurti vartotojo profilio sistemą remiantis pateikta tema -> https://github.com/robotautas/kursas/wiki/Django:-Vartotojo-profilio-puslapis
 2. Išplėsti ją papildomomis funkcijomis.
 
 Ši užduotis tikrina jūsų gebėjimą:
 * Kurti modelius ir ryšius
 * Dirbti su formomis
-* Valdyti autentifikaciją
 * Naudoti Django built-in funkcionalumą
-* Atlikti validaciją
-* Tvarkingai struktūruoti projektą
+* Naudoti Django dokumentaciją ir google/AI skills :D 
 
 ## Vertinimas
 
 | Užduotis | Balai |
 |---|---|
 | 1 dalis – Profilio sistema | 0.15 taškai |
-| 2 dalis – Papildomos funkcijos (abi) | 0.1 taškas |
+| 2 dalis – Papildoma funkcija | 0.1 taškas |
 | Iš viso | 0.25 taškai |
-
-Jei 2 dalies užduotys įgyvendintos tik iš dalies – taškas gali būti mažinamas.
 
 ---
 
